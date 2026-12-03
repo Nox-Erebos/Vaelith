@@ -1,6 +1,6 @@
 # Update Log
 
-### | Sunday, 15 Nov 2026: 1 hour (Sina)
+### | Sunday, 15 Nov 2026: 1 hour
   - Generalized the random attribute generation system
   - Revised Gameplay sequence and curing system
 
